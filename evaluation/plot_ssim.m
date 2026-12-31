@@ -120,12 +120,12 @@ k1=10^(-10)*rand([NumRx,36,401]); %-10
 
 
 
-ssimv1 = zeros(20,1);
-ssimv2 = zeros(20,1);
-ssimv3 = zeros(20,1);
-ssimv4 = zeros(20,1);
+ssimv1 = zeros(21,1);
+ssimv2 = zeros(21,1);
+ssimv3 = zeros(21,1);
+ssimv4 = zeros(21,1);
 maxP =  200;
-for i = 1:20
+for i = 1:21
         ssimv1(i,1) = ssim(abs(squeeze(pdap1(i,:,:)))/maxP,abs(squeeze(pdap2(i,:,:)))/maxP);%T-GAN
         ssimv2(i,1) = ssim(abs(squeeze(pdap1(i,:,:)))/maxP,abs(squeeze(pdap3(i,:,:)))/maxP);%TT-GAN
         ssimv3(i,1) = ssim(abs(squeeze(pdap1(i,:,:)))/maxP,abs(squeeze(pdap4(i,:,:)))/maxP);%GAN
