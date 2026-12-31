@@ -288,8 +288,8 @@ for layer in d_model.layers:
 
 
 #lr_schedule = keras.optimizers.schedules.ExponentialDecay(initial_learning_rate=1e-2,decay_steps=1000,decay_rate=0.5)
-generator_optimizer = keras.optimizers.SGD(learning_rate=0.0002) #%0.0001
-discriminator_optimizer = keras.optimizers.Adam(learning_rate=0.0002) #%0.0001
+generator_optimizer = keras.optimizers.SGD(learning_rate=0.0001) #%0.0001
+discriminator_optimizer = keras.optimizers.Adam(learning_rate=0.0001) #%0.0001
 
 
 wgan = WGAN(discriminator=d_model,generator=g_model,latent_dim=latent,discriminator_extra_steps=2,)
