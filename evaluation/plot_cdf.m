@@ -221,7 +221,7 @@ figure('color',[1,1,1],'DefaultAxesFontSize',25)
 ecdf(rms1,'Bounds','on','Alpha',0.01);
 hold on
 cdf2=cdfplot(rms7); %rms7
-rms6(rms6>40)=[];
+
 cdf3 = cdfplot(rms6);
 cdf4 = cdfplot(rms2);
 cdf5 = cdfplot(rms5);
