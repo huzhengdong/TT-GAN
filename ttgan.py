@@ -305,7 +305,7 @@ generator_optimizer = keras.optimizers.SGD(learning_rate=0.0001)
 discriminator_optimizer = keras.optimizers.Adam(learning_rate=0.0001)
 
 
-wgan = WGAN(discriminator=d_model,generator=g_model,sourceD=d_model_source,sourceG=g_model_source,latent_dim=latent,discriminator_extra_steps=2,)
+wgan = WGAN(discriminator=d_model,generator=g_model,sourceD=d_model_source,sourceG=g_model_source,latent_dim=latent,discriminator_extra_steps=3,)
 wgan.compile(d_optimizer=discriminator_optimizer,g_optimizer=generator_optimizer,g_loss_fn=generator_loss,d_loss_fn=discriminator_loss,loss_fn=keras.losses.BinaryCrossentropy(from_logits=True),)
 
 #filepath = 'best_gan.h'
