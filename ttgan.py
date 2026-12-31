@@ -188,7 +188,7 @@ class WGAN(keras.Model):
         self.loss_fn = loss_fn
 
     def gradient_penalty(self, batch_size, real_channel, fake_channel,condition):
-        alpha = tf.random.normal([batch_size, 1], 0.0, 1.0)
+        alpha = tf.random.uniform([batch_size, 1], minval=0.0, maxval=1.0)
         diff = fake_channel - real_channel
         interpolated = real_channel + alpha * diff
         diff = fake_channel - real_channel
